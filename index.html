@@ -3,14 +3,95 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>MatteLab — Free Local AI Background Remover &amp; Mask Editor</title>
     <meta
       name="description"
-      content="MatteLab — Privacy-first, client-side AI background remover. Extract pixel-exact alpha masks, refine hair and edges with manual brushes, customize solid/gradient/image backdrops, crop for social formats, and export lossless transparent PNGs."
+      content="Remove image backgrounds 100% locally in your browser with MatteLab. Extract pixel-exact alpha masks, refine hair and edges with manual brushes, add solid or gradient backdrops, crop for social ratios, and export lossless transparent PNGs with zero uploads."
     />
-    <title>MatteLab — Local AI Background Remover Studio</title>
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link
+      rel="canonical"
+      href="https://ekvansh9-pixel.github.io/mattelab-ai-background-remover/"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MatteLab Studio" />
+    <meta
+      property="og:url"
+      content="https://ekvansh9-pixel.github.io/mattelab-ai-background-remover/"
+    />
+    <meta
+      property="og:title"
+      content="MatteLab — Free Local AI Background Remover &amp; Mask Editor"
+    />
+    <meta
+      property="og:description"
+      content="Privacy-first client-side AI background removal. Preserves original RGB pixels, supports manual Erase/Restore brushes, gradients, aspect crops, and lossless PNG export."
+    />
+    <meta
+      property="og:image"
+      content="https://ekvansh9-pixel.github.io/mattelab-ai-background-remover/samples/portrait-curly-hair.jpg"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="MatteLab — Free Local AI Background Remover &amp; Mask Editor"
+    />
+    <meta
+      name="twitter:description"
+      content="Remove backgrounds locally in your browser via WebGPU &amp; ONNX WASM with pixel-exact RGB preservation and lossless PNG export."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ekvansh9-pixel.github.io/mattelab-ai-background-remover/samples/portrait-curly-hair.jpg"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "MatteLab Studio",
+        "url": "https://ekvansh9-pixel.github.io/mattelab-ai-background-remover/",
+        "description": "Privacy-first client-side AI background remover and mask refinement studio running locally via ONNX Runtime Web.",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (Modern Web Browser)",
+        "browserRequirements": "Requires WebAssembly or WebGPU support",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Client-side AI background segmentation with zero server uploads",
+          "Original RGB pixel and ICC color profile preservation",
+          "Non-destructive mask refinement sliders and manual Erase/Restore brushes",
+          "Solid, gradient, and custom image backdrop replacement",
+          "Social aspect ratio crop presets and batch processing",
+          "Lossless 32-bit RGBA transparent PNG export"
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#0b0d11] text-[#e5e7eb] antialiased selection:bg-teal-500/30 selection:text-teal-100">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:720px;margin:48px auto;padding:24px;font-family:sans-serif;color:#e5e7eb;">
+        <h1>MatteLab — Local AI Background Remover Studio</h1>
+        <p>
+          Remove backgrounds from JPG, PNG, and WEBP images directly in your browser using
+          local ONNX AI models with zero server uploads. Enable JavaScript to launch the
+          interactive studio.
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

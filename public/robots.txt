@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ekvansh9-pixel.github.io/mattelab-ai-background-remover/sitemap.xml
