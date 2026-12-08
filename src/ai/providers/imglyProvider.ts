@@ -285,10 +285,10 @@ export class ImglyBackgroundRemovalProvider implements SegmentationProvider {
           error
         );
       }
-      if (/resource|fetch|404|network/i.test(message)) {
+      if (/resource|fetch|404|network|module|wasm|session/i.test(message)) {
         throw new SegmentationError(
           'MODEL_LOAD_FAILED',
-          'Could not load AI model weights or WASM runtime.',
+          `Could not load AI model weights or WASM runtime (${message}).`,
           error
         );
       }

@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 function productionCspPlugin(): Plugin {
   const cspContent = [
     "default-src 'self'",
-    "script-src 'self' 'wasm-unsafe-eval'",
+    "script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval' blob:",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' blob: data:",
     "worker-src 'self' blob:",

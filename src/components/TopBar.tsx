@@ -3,7 +3,6 @@ import {
   HelpCircle,
   ImagePlus,
   Info,
-  Layers,
   Redo2,
   RotateCcw,
   ShieldCheck,
@@ -11,6 +10,8 @@ import {
   Undo2,
 } from 'lucide-react';
 import type { BackgroundMode } from '../editor/types';
+
+const LOGO_SRC = `${(import.meta.env.BASE_URL ?? '/').replace(/\/?$/, '/')}favicon.svg`;
 
 interface TopBarProps {
   hasSession: boolean;
@@ -52,9 +53,11 @@ export function TopBar({
       {/* Brand + Privacy Badge */}
       <div className="flex items-center gap-3">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-teal-400/30 bg-teal-500/15 text-teal-300">
-            <Layers className="h-4 w-4" />
-          </div>
+          <img
+            src={LOGO_SRC}
+            alt="MatteLab logo"
+            className="h-8 w-8 rounded-lg border border-teal-400/25 object-cover"
+          />
           <div>
             <div className="flex items-center gap-2">
               <span className="text-sm font-semibold tracking-tight text-white">MatteLab</span>
