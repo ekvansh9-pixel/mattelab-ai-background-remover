@@ -61,13 +61,13 @@ export function UploadDropzone({
       <div className="mx-auto max-w-2xl text-center">
         <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-teal-500/25 bg-teal-500/10 px-3 py-1 text-xs font-medium text-teal-300">
           <Sparkles className="h-3.5 w-3.5" />
-          <span>100% Free · On-Device AI BG Remover · Zero Watermarks</span>
+          <span>100% Free · On-Device Processing · Zero Watermarks</span>
         </div>
         <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-          Free Background Remover with Local AI Precision
+          Free Background Remover
         </h1>
         <p className="mt-2.5 text-sm leading-relaxed text-zinc-400">
-          A fast, free AI BG remover running entirely in your browser. Automatically isolate
+          A fast, free background remover running entirely in your browser. Automatically isolate
           people, hair, fur, and products while preserving original RGB pixels—refine masks
           manually, swap backdrops, crop for social formats, and export lossless transparent PNGs.
         </p>
